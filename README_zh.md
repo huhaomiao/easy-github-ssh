@@ -16,7 +16,7 @@
 在任何新服务器的终端中，运行以下单行命令（确保将命令中的 URL 替换为您 Fork 或自行上传的真实地址）：
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/<YOUR_GITHUB_USERNAME>/github-ssh-wizard/main/install.sh)
+bash <(curl -s https://raw.githubusercontent.com/<YOUR_GITHUB_USERNAME>/easy-github-ssh/main/install.sh)
 ```
 
 ### 运行流程图

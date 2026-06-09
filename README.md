@@ -16,7 +16,7 @@ This is an automated Bash script designed for both lazy folks and geeks. With ju
 In any new server terminal, run the following single-line command (make sure to replace the URL with your actual forked or uploaded raw address):
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/<YOUR_GITHUB_USERNAME>/github-ssh-wizard/main/install.sh)
+bash <(curl -s https://raw.githubusercontent.com/<YOUR_GITHUB_USERNAME>/easy-github-ssh/main/install.sh)
 ```
 
 ### Execution Flow
